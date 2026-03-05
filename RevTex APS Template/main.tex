@@ -1,0 +1,295 @@
+\documentclass[nofootinbib,prd,12pt,preprint,
+longbibliography,superscriptaddress]{revtex4-1}
+%\documentclass[nofootinbib,prd,12pt,preprint,longbibliography]{revtex4-2}
+%\documentclass{revtex4-2}
+
+\usepackage{graphicx}
+\usepackage{epstopdf}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{amsthm}
+\usepackage{color}
+\usepackage{array}
+%\usepackage{eucal}
+\usepackage{verbatim}
+\usepackage{url}
+\usepackage{graphicx}
+\usepackage{braket}
+\usepackage{epsfig}
+%\usepackage{showkeys}
+%\usepackage{xcolor}
+%\usepackage{hyperref}
+\usepackage[
+colorlinks=true,
+linkcolor=blue,
+urlcolor=magenta,
+filecolor=blue,
+citecolor=red,
+pdfstartview=FitV,
+pdftitle={},
+pdfauthor={},
+pdfsubject={},
+pdfkeywords={},
+pdfpagemode={},
+bookmarksopen=true
+]{hyperref}
+\usepackage{lipsum}
+\usepackage{lipsum}
+\usepackage{orcidlink}
+
+\linespread{1.1}
+
+\newcommand{\Exp}[1]{\exp{\biggl(#1 \biggr)}}
+\newcommand{\BP}[1]{\biggl(#1 \biggr)}
+\newcommand{\bb}[1]{\mathbf{#1}}
+\newcommand{\ex}[1]{\mathrm{e}^{#1}}
+\newcommand{\EX}[1]{\exp{\biggl(#1 \biggr)}}
+\newcommand{\EEX}[1]{\exp{\Biggl[#1 \Biggr]}}
+\newcommand{\EEEX}[1]{\exp{\left[\vbox to 21pt{} #1 \right]}}
+\newcommand{\pa}[1]{\left(#1 \right)}
+\newcommand{\PA}[1]{\biggl(#1 \biggr)}
+\newcommand{\PPA}[1]{\left(\vbox to 21pt{} #1 \right)}
+\newcommand{\BR}[1]{\Biggl[#1 \Biggr]}
+\newcommand{\BBR}[1]{\left[\vbox to 21pt{} #1 \right]}
+%\newcommand{\bb}[1]{\mathbb{#1}}
+\newcommand{\bbb}[1]{\mathbf{#1}}
+\newcommand{\ca}[1]{\mathcal{#1}}
+\newcommand{\scr}[1]{\mathscr{#1}}
+\newcommand{\abs}[1]{\left|#1\right|}
+\newcommand{\ave}[1]{\langle #1\rangle}
+
+\def\tr{{\mathrm{tr}}}
+\def\ii{{\mathrm{i}}}
+\def\csec{{\mathrm{csec}}}
+\def\csch{{\mathrm{csch}}}
+\def\coth{{\mathrm{coth}}}
+\def\sinh{{\mathrm{sinh}}}
+\def\cosh{{\mathrm{cosh}}}
+\def\tanh{{\mathrm{tanh}}}
+\def\m{{\mu}}
+\def\w{{\omega}}
+\def\n{{\nu}}
+\def\ep{{\epsilon}}
+%\def\d{{\delta}}
+\def\rh{\rho}
+\def\th{{\theta}}
+\def\a{{\alpha}}
+%\def\T{{\Theta}}
+\def\frac#1#2{{#1\over #2}}
+\def\l{{\lambda}}
+\def\G{{\Gamma}}
+\def\D{{\Delta}}
+\def\g{{\gamma}}
+\def\s{\sqrt}
+\def\ch{{\chi}}
+\def\b{{\beta}}
+\def\CA{{\cal A}}
+\def\CC{{\cal C}}
+\def\CI{{\cal I}}
+\def\CO{{\cal O}}
+\def\o{{\rm ord}}
+\def\k{{\kappa}}
+
+\def\Ph{{\Phi }}
+\def\L{{\Lambda}}
+\def\CN{{\cal N}}
+\def\p{\partial}
+\def\pslash{\p \llap{/}}
+\def\Dslash{D \llap{/}}
+\def\Mp{m_{{\rm P}}}
+\def\apm{{\alpha'}}
+\def\r{\rightarrow}
+\def\Re{{\rm Re}}
+\def\MG{{\bf MG:}}
+
+\def\d{{\mathrm{d}}}
+
+\def\be{\begin{equation}}
+	\def\ee{\end{equation}}
+\def\ba{\begin{eqnarray}}
+	\def\ea{\end{eqnarray}}
+
+\def\de{\partial}
+\def\db{\bar{\partial}}
+\def\we{\wedge}
+\def\lr{\leftrightarrow}
+\def\f {\frac}
+\def\df {\dfrac}
+\def\ti{\tilde}
+\def\ap{\alpha}
+\def\al{\alpha'}
+\def\pr{\propto}
+\def\mb{\mathbf}
+\def\ddd{\cdot\cdot\cdot}
+\def\no{\nonumber \\}
+\def\nn{\nonumber \\}
+\def\la{\langle}
+\def\lb{\rangle}
+\def\ep{\epsilon}
+\def\ddbp{\mbox{D}p-\overline{\mbox{D}p}}
+\def\ddbt{\mbox{D}2-\overline{\mbox{D}2}}
+\def\ov{\overline}
+\def\cl{\centerline}
+\def\vp{\varphi}
+
+\numberwithin{equation}{section}
+\renewcommand\theequation{\arabic{section}.\arabic{equation}}
+
+%\numberwithin{equation}{section}
+
+%hypenation
+%\tolerance=9999
+%\emergencystretch=10pt
+%\hyphenpenalty=10000
+%\exhyphenpenalty=100
+
+% Absurd macros
+\newcommand{\CNu}{\text{Caffeinated Neutrino}} % Caffeinated Neutrino
+\newcommand{\HOA}{\text{HOA}} % Highly Optimistic Approx
+\newcommand{\deadline}{\text{deadline}}
+
+\newcommand{\Latte}{\text{Latte}}
+\newcommand{\cat}{\text{\texttt{cat}}}
+\newcommand{\funding}{\text{Give us more money}}
+\newcommand{\oops}{\textbf{Oops!}}
+\newcommand{\intern}{\text{blameless intern}}
+% Funny enhancement macro
+\newcommand{\obscurequote}{\textit{\"{U}ber-precise uncertainty is still uncertain --- Schrodinger, probably}}
+
+\begin{document}
+	
+	\title{Simulating Quantum Fluctuations of Caffeinated Neutrinos}
+	
+	\author{Ima Phake}
+	\affiliation{Department of Theoretical Absurdity, University of Inexplicable Studies}
+	
+	\date{April 1, 2025}
+	
+	\begin{abstract}
+		We computationally investigate the stochastic emergence of \CNu s within an optimistically approximated vacuum chamber adorned with motivational posters and suspiciously sentient coffee machines. Leveraging the Highly Optimistic Approximation (\HOA), Mathematica-fueled numerical simulations, and sporadic bursts of interpretive dance-inspired code debugging, we derive results that rigorously uphold our expectations: namely, nothing of consequence—except for the occasional existential crisis in the source code. Results confirm our bias and contradict common sense. These findings motivate a desperately needed, multi-hundred-page funding proposal to explore the enigmatic behavior of teetotaling black holes and their unexpected coupling to artisanal foam dynamics.
+	\end{abstract}
+	\maketitle
+	
+	\section{Introduction}
+	
+	The pursuit of \CNu s began in earnest when a graduate student mistook a cup of coffee for dark matter~\cite{Einstein1923Banana}. Since then, physicists have explored their behavior under the Highly Optimistic Approximation (\HOA), which assumes the universe is just vibing~\cite{Smith2022Void}. Prior work also suggests \CNu s may couple to artisanal foam~\cite{BaristaSymmetry2021}. Anecdotal data collected during midterm grading sessions reveals a correlation between theoretical progress and caffeine dosage, though some suspect this is a statistical artifact induced by jittery handwriting~\cite{QuantumRegret, UncertaintyLove}.
+	
+	Our approach is unapologetically theoretical, with no actual experiments performed (on purpose). This was not due to lack of funding, equipment, or competent lab staff — although all of those factors certainly helped. Rather, we argue that the true nature of \CNu s can only be understood in the platonic realm of Mathematica notebooks and unresolved integrals. When confronted with physical inconsistencies, we did what all good theorists do: changed the assumptions until they stopped complaining. The symbolic and numerical machinery at our disposal is sophisticated enough to produce equations that appear meaningful under dim lighting and a sufficient dose of espresso. If reality fails to conform to our models, that is surely a failure of reality, not theory.
+	
+	
+	\section{Theoretical Framework}
+	
+	Our model uses an expressive field: the milk-to-espresso ratio \Latte$(t)$.
+	\be
+	\psi_{\CNu} = \s{\hbar} e^{\ii\pi/3} \cdot \Latte(t)
+	\ee
+	
+	This framework is made more solid by our use of italics and unjustified confidence. Inspired by the Latte Lagrangian~\cite{CaffeinatedMistake2019}, we postulate that baristas can enact symmetry breaking via foam art, particularly in topologically nontrivial mugs.
+	
+	\subsection{Matrix Formalism}
+	
+	To capture the oscillations among Espresso, Cappuccino, and Flat White states, we propose:
+	\[
+	\mathbf{C}_{\text{brew}} =
+	\begin{bmatrix}
+		1 & \ii & \s{2} \\
+		\pi & 0 & e \\
+		42 & -1 & \infty
+	\end{bmatrix}
+	\]
+	
+	The trace is undefined due to emotional instability of the third row~\cite{MoodyMatrices2023}. We suspect entanglement with a neighboring donut field may play a role~\cite{InterdimensionalToast}. The determinant is imaginary, but insists it's valid.
+	
+	Eigenstates of this matrix correspond to caffeine-induced hallucinations, labeled by flavor quantum numbers $\ket{\textsc{vanilla}}$, $\ket{\textsc{hazelnut}}$, and $\ket{\textsc{existentialdread}}$. Normalization fails unless you believe hard enough.
+	
+	\subsection{Subliminal Subsections}
+	
+	We find the following subequations are best appreciated after two double-shots~\cite{FluctuatingTequila}:
+	\begin{subequations}
+		\begin{align}
+			E &= mc^2 + \text{shipping cost} \\
+			F &= ma + \text{existential inertia} \\
+			\Delta S &= \int \text{procrastination} ~ dt \\
+			P(\text{insight}) &= \lim_{t \to \deadline^-} \frac{1}{\log t} \\
+			\langle \hat{y} \rangle &= \int y \cdot \text{vibe}(y) ~ dy
+		\end{align}
+	\end{subequations}
+	
+	For completeness, we also define the Caffeinated Uncertainty Principle:
+	\[
+	\sigma_{\text{focus}} \cdot \sigma_{\text{buzz}} \geq \hbar \cdot \text{caffeine level}
+	\]
+	
+	This relationship has been verified across multiple sleepless nights and at least three final submission portals.
+	
+	\subsection{Vanilla Hazelnut Dread Phase}
+	
+	In extreme parameter regimes (e.g., 3 AM grant deadlines, espresso shortage), the system transitions into the Vanilla Hazelnut Dread (VHD) phase. The order parameter $\Phi_{\text{VHD}}$ is defined as:
+	\[
+	\Phi_{\text{VHD}} = \left( \textsc{anxiety}^{3/2} + \frac{\textsc{vanilla} \cdot \textsc{hazelnut}}{\textsc{caffeine}^{0.7}} \right) e^{-\text{hope}}
+	\]
+	
+	This phase is thermodynamically unstable, yet stubbornly persistent. Simulations suggest it arises naturally in any lab where the coffee machine is sentient and vindictive~\cite{CoffeeMachineConsciousness}.
+	
+	
+	\section{Computational Methods}
+	
+	\begin{figure}[h]
+		\centering
+		\includegraphics[width=0.45\textwidth]{cat.jpg}
+		\caption{Theory \cat, shown here simulating the path integral over dinner options.}
+	\end{figure}
+	
+	In keeping with our theoretical disposition and natural aversion to experimental apparatus, all investigations were conducted numerically in a strictly hypothetical vacuum. However, The room temperature was maintained at precisely 294.15 Kelvin to make ourselves forget about climate change. Each computational run was initiated by playing Lo-fi beats to relax and caffeinate neutrinos~\cite{SchrodingerEspresso, CoffeeMachineConsciousness}. The primary tool was \textsc{Mathematica} v4.2.0, chosen for its symbolic dexterity, out of the box support for arbitrary precision arithmetic and its uncanny ability to crash only when unsaved notebooks are involved. 
+	
+	We modeled the evolution of the \CNu ~field $\psi_{\CN}$ using a complex-valued, non-linear foam-dynamics equation derived from the extended Latte Lagrangian~\cite{CaffeinatedMistake2019}. The simulations involved solving the non-linear foam wave equation in a curved barista-space background, while manually selecting plot colors to match the mood of each weekday. Initial conditions were sampled from a Boltzmann distribution over barista error margins. Perturbative expansions were carried out up to $\mathcal{O}(\text{boredom}^3)$, and saddle-point approximations were used whenever integrals began to resemble regret. Precision was regulated by the amount of sugar in the coder’s bloodstream. When plotting the imaginary part of $\psi_{\CN}$ as a function of espresso intensity, \texttt{NDSolve} refused to converge unless coaxed with poetry and screenshots of latte art.
+	
+	We emphasize that no amount of numerical stability analysis could overcome the chaos introduced by random keyboard cat interference and inexplicable kernel crashes during peak caffeine hours. Indeed, one particularly dense run crashed after printing only “Evaluating cell…” for three hours, during which the intern aged visibly. These experiences confirm the longstanding conjecture that numerical computation is not immune to existential despair.
+	
+	Computations were, however, made arbitrarily precise by incrementally increasing the working precision until the result agreed with our intuition. In cases of numerical instability, we simply reinterpreted divergence as a feature, not a bug — a standard practice in the field. Notably, some of our more enlightening results emerged during kernel panics and rogue palette windows that refused to close, reinforcing our belief in the creative potential of numerical chaos.
+	
+	
+	
+	\section{Results and Discussion}
+	
+	The numerical simulations revealed several unexpected features, most of which appeared while debugging unrelated sections of code. Key observables — such as the \CNu~density amplitude and the latte-foam curvature tensor — displayed nontrivial dependence on playlist entropy and kernel evaluation depth.
+	
+	Figure~\ref{fig:detrate} (omitted for clarity) would have shown a spike in numerical ``detections" precisely at the point where the runtime exceeded the author's patience threshold. These computational artifacts correlated strongly with high imaginary components in the \texttt{ReImPlot} output and low disk space warnings, suggesting an emergent chaotic attractor shaped like a coffee ring.
+	
+	The detection rates in Table~\ref{tab:results} were extracted using a stochastic rounding algorithm applied to numerical output. Trial 3’s “NaN” outcome was traced to a rogue \texttt{Sqrt[-1]} lurking in a supposedly real-valued function. Trial 4’s negative rate is interpreted as evidence for retrocausal foam entanglement — a phenomenon currently under peer hallucination.
+	
+	\begin{table}[h]
+		\centering
+		\begin{tabular}{c|c|c}
+			\hline
+			Trial & Detection Rate (\CNu/hr) & Comment \\
+			\hline
+			1 & 0.0001 & Probably a rounding error \\
+			2 & 42 & Numerical resonance with Answer constant \\
+			3 & NaN & Uncooperative branch cut \\
+			4 & -17 & Retrocausal backpropagation? \\
+			5 & 3.14159 & Consistent with dessert-level precision \\
+			\hline
+		\end{tabular}
+		\caption{Computed detection rates from symbolic evaluation of the \CNu ~field.}
+		\label{tab:results}
+	\end{table}
+	
+	Further analysis indicates strong coupling between Mathematica’s \texttt{Manipulate} interface and user frustration loops. Repeated evaluations near critical caffeine input thresholds produced solutions that were either deeply insightful or accidentally deleted. These results support our thesis that numerical methods are best interpreted poetically, especially when numerical convergence fails to occur.
+	
+	\section{Conclusion}
+	
+	We conclude that \CNu s either do not exist or have evolved the computational equivalent of ghosting us~\cite{DarkMatterGuilt}. Despite repeated numerical integrations, analytic continuations, and perturbative bribes, their wavefunction stubbornly refused to collapse in our simulations. This leads us to propose that \CNu s are not merely elusive — they are passive-aggressively unobservable, much like certain co-authors during paper deadlines.
+	
+	Nevertheless, we remain undeterred. A 600-page funding proposal, tentatively titled ``\funding,'' is being iteratively generated by a custom GPT-assisted LaTeX environment and will soon be submitted to at least three incompatible grant agencies~\cite{FundingProposalEntropy, SisyphusFunding}. Early drafts already feature six appendices of footnotes, a flowchart of caffeine intake vs. numerical convergence, and a speculative diagram of the Quantum Froth Lattice, which may or may not be edible.
+	
+	Future research directions include probing the Higgs-brew mechanism, which we believe to be spontaneously broken during decaf hours, and developing a new lactose-based mass generation framework for neutrinos~\cite{DairyDiscrepancy2020}. We are also exploring whether the notion of ``mass” itself might simply be a misinterpretation of foam density gradients in a non-commutative macchiato space. It is clear from this work that reality — much like numerical integration — cannot be trusted.
+	
+	
+	\section*{Acknowledgments}
+	We thank our coffee machine~\cite{CoffeeMachineConsciousness}, the \texttt{Quit Kernel} button in Mathematica, and the \cat ~who provided most of the theoretical insight~\cite{CatReviewer2020}. Additional thanks to the \intern ~who willingly took the blame~\cite{BlameTheIntern2024}.
+	
+	\bibliography{bibliography}
+	\bibliographystyle{JHEP}
+\end{document}
