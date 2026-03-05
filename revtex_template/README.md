@@ -1,4 +1,5 @@
 # REVTeX Templates
+
 Templates related to the REVTeX document class, commonly used for APS/AIP journals.
 
 Contents:
