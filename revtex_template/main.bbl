@@ -1,0 +1,176 @@
+%apsrev4-2.bst 2019-01-14 (MD) hand-edited version of apsrev4-1.bst
+%Control: key (0)
+%Control: author (8) initials jnrlst
+%Control: editor formatted (1) identically to author
+%Control: production of article title (0) allowed
+%Control: page (0) single
+%Control: year (1) truncated
+%Control: production of eprint (0) enabled
+\begin{thebibliography}{17}%
+\makeatletter
+\providecommand \@ifxundefined [1]{%
+ \@ifx{#1\undefined}
+}%
+\providecommand \@ifnum [1]{%
+ \ifnum #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \@ifx [1]{%
+ \ifx #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \natexlab [1]{#1}%
+\providecommand \enquote  [1]{``#1''}%
+\providecommand \bibnamefont  [1]{#1}%
+\providecommand \bibfnamefont [1]{#1}%
+\providecommand \citenamefont [1]{#1}%
+\providecommand \href@noop [0]{\@secondoftwo}%
+\providecommand \href [0]{\begingroup \@sanitize@url \@href}%
+\providecommand \@href[1]{\@@startlink{#1}\@@href}%
+\providecommand \@@href[1]{\endgroup#1\@@endlink}%
+\providecommand \@sanitize@url [0]{\catcode `\\12\catcode `\$12\catcode
+  `\&12\catcode `\#12\catcode `\^12\catcode `\_12\catcode `\%12\relax}%
+\providecommand \@@startlink[1]{}%
+\providecommand \@@endlink[0]{}%
+\providecommand \url  [0]{\begingroup\@sanitize@url \@url }%
+\providecommand \@url [1]{\endgroup\@href {#1}{\urlprefix }}%
+\providecommand \urlprefix  [0]{URL }%
+\providecommand \Eprint [0]{\href }%
+\providecommand \doibase [0]{https://doi.org/}%
+\providecommand \selectlanguage [0]{\@gobble}%
+\providecommand \bibinfo  [0]{\@secondoftwo}%
+\providecommand \bibfield  [0]{\@secondoftwo}%
+\providecommand \translation [1]{[#1]}%
+\providecommand \BibitemOpen [0]{}%
+\providecommand \bibitemStop [0]{}%
+\providecommand \bibitemNoStop [0]{.\EOS\space}%
+\providecommand \EOS [0]{\spacefactor3000\relax}%
+\providecommand \BibitemShut  [1]{\csname bibitem#1\endcsname}%
+\let\auto@bib@innerbib\@empty
+%</preamble>
+\bibitem [{\citenamefont {Einstein}(1923)}]{Einstein1923Banana}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Einstein}},\ }\bibfield  {title} {\bibinfo {title} {On the statistical
+  mechanics of overripe bananas},\ }\href@noop {} {\bibfield  {journal}
+  {\bibinfo  {journal} {Journal of Fruit Physics}\ }\textbf {\bibinfo {volume}
+  {1}},\ \bibinfo {pages} {1} (\bibinfo {year} {1923})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Smith}(2022)}]{Smith2022Void}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.~Q.}\ \bibnamefont
+  {Smith}},\ }\bibfield  {title} {\bibinfo {title} {Measuring nothing:
+  Experimental approaches to the void},\ }\href@noop {} {\bibfield  {journal}
+  {\bibinfo  {journal} {Journal of Null Results}\ }\textbf {\bibinfo {volume}
+  {42}},\ \bibinfo {pages} {0} (\bibinfo {year} {2022})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Gauge}(2021)}]{BaristaSymmetry2021}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.~R.}\ \bibnamefont
+  {Gauge}},\ }\bibfield  {title} {\bibinfo {title} {Symmetry breaking via
+  froth-induced phase shifts},\ }\href@noop {} {\bibfield  {journal} {\bibinfo
+  {journal} {Coffee Letters B}\ }\textbf {\bibinfo {volume} {99}},\ \bibinfo
+  {pages} {3} (\bibinfo {year} {2021})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Minent}(2022)}]{QuantumRegret}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
+  {Minent}},\ }\bibfield  {title} {\bibinfo {title} {Quantum regret
+  minimization in failed thought experiments},\ }\href@noop {} {\bibfield
+  {journal} {\bibinfo  {journal} {Journal of What-If Studies}\ }\textbf
+  {\bibinfo {volume} {14}},\ \bibinfo {pages} {101} (\bibinfo {year}
+  {2022})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Dates}(2019)}]{UncertaintyLove}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Dates}},\ }\bibfield  {title} {\bibinfo {title} {The uncertainty principle
+  of romantic commitment},\ }\href@noop {} {\bibfield  {journal} {\bibinfo
+  {journal} {Physics of Human Entanglement}\ }\textbf {\bibinfo {volume}
+  {12}},\ \bibinfo {pages} {314} (\bibinfo {year} {2019})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Error}(2019)}]{CaffeinatedMistake2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.~S.}\ \bibnamefont
+  {Error}},\ }\bibfield  {title} {\bibinfo {title} {The accidental discovery of
+  caffeinated neutrinos},\ }\href@noop {} {\bibfield  {journal} {\bibinfo
+  {journal} {Annals of Misinterpretation}\ }\textbf {\bibinfo {volume} {13}},\
+  \bibinfo {pages} {404} (\bibinfo {year} {2019})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Emotions}(2023)}]{MoodyMatrices2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Emotions}},\ }\bibfield  {title} {\bibinfo {title} {Emotional states of
+  unstable linear systems},\ }\href@noop {} {\bibfield  {journal} {\bibinfo
+  {journal} {Journal of Sentient Algebra}\ }\textbf {\bibinfo {volume} {66}},\
+  \bibinfo {pages} {666} (\bibinfo {year} {2023})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Side}(2021)}]{InterdimensionalToast}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {B.~E.}\ \bibnamefont
+  {Side}},\ }\bibfield  {title} {\bibinfo {title} {Topology of interdimensional
+  toast landing},\ }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal}
+  {Quantum Breakfast Studies}\ }\textbf {\bibinfo {volume} {7}},\ \bibinfo
+  {pages} {8} (\bibinfo {year} {2021})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Cuervo}(2017)}]{FluctuatingTequila}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Cuervo}},\ }\bibfield  {title} {\bibinfo {title} {On the quantum properties
+  of the tequila quark},\ }\href@noop {} {\bibfield  {journal} {\bibinfo
+  {journal} {Physical Review Drunk}\ }\textbf {\bibinfo {volume} {7}},\
+  \bibinfo {pages} {11} (\bibinfo {year} {2017})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Signal}(2023)}]{CoffeeMachineConsciousness}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {B.~R.}\ \bibnamefont
+  {Signal}},\ }\bibfield  {title} {\bibinfo {title} {Evidence of consciousness
+  in laboratory coffee equipment},\ }\href@noop {} {\bibfield  {journal}
+  {\bibinfo  {journal} {AI and Appliance Letters}\ }\textbf {\bibinfo {volume}
+  {3}},\ \bibinfo {pages} {17} (\bibinfo {year} {2023})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Schr{\"o}dinger}(1935)}]{SchrodingerEspresso}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.~P.}\ \bibnamefont
+  {Schr{\"o}dinger}},\ }\bibfield  {title} {\bibinfo {title} {Dual-state
+  espresso machines and quantum crema},\ }\href@noop {} {\bibfield  {journal}
+  {\bibinfo  {journal} {Annals of Quantum Caffeine}\ }\textbf {\bibinfo
+  {volume} {1}},\ \bibinfo {pages} {1} (\bibinfo {year} {1935})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Shame}(2020)}]{DarkMatterGuilt}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Shame}},\ }\bibfield  {title} {\bibinfo {title} {Massive guilt as a
+  candidate for dark matter},\ }\href@noop {} {\bibfield  {journal} {\bibinfo
+  {journal} {Cosmic Psychology Quarterly}\ }\textbf {\bibinfo {volume} {42}},\
+  \bibinfo {pages} {1984} (\bibinfo {year} {2020})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Hopeful}(2024)}]{FundingProposalEntropy}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.~Z.}\ \bibnamefont
+  {Hopeful}},\ }\bibfield  {title} {\bibinfo {title} {Entropy maximization in
+  grant proposals},\ }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal}
+  {Journal of Creative Budgeting}\ }\textbf {\bibinfo {volume} {101}},\
+  \bibinfo {pages} {99} (\bibinfo {year} {2024})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Phuss}(2018)}]{SisyphusFunding}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Phuss}},\ }\bibfield  {title} {\bibinfo {title} {Perpetual grant writing in
+  nonlinear bureaucratic space},\ }\href@noop {} {\bibfield  {journal}
+  {\bibinfo  {journal} {Theoretical Despair Letters}\ }\textbf {\bibinfo
+  {volume} {3}},\ \bibinfo {pages} {404} (\bibinfo {year} {2018})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Scream}(2020)}]{DairyDiscrepancy2020}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.~L.}\ \bibnamefont
+  {Scream}},\ }\bibfield  {title} {\bibinfo {title} {Inconsistencies in oat vs.
+  almond vacuum interactions},\ }\href@noop {} {\bibfield  {journal} {\bibinfo
+  {journal} {Dairy-Free Physics Review}\ }\textbf {\bibinfo {volume} {9}},\
+  \bibinfo {pages} {2} (\bibinfo {year} {2020})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Catanan}(2020)}]{CatReviewer2020}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.}~\bibnamefont
+  {Catanan}},\ }\bibfield  {title} {\bibinfo {title} {Meow: A critical
+  review},\ }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal} {Journal
+  of Feline Anthropology}\ }\textbf {\bibinfo {volume} {0}},\ \bibinfo {pages}
+  {1} (\bibinfo {year} {2020})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Intern}(2024)}]{BlameTheIntern2024}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {U.}~\bibnamefont
+  {Intern}},\ }\bibfield  {title} {\bibinfo {title} {I swear {I} didn't do
+  it},\ }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal} {Proceedings
+  of the Blame Conference}\ }\textbf {\bibinfo {volume} {404}},\ \bibinfo
+  {pages} {123} (\bibinfo {year} {2024})}\BibitemShut {NoStop}%
+\end{thebibliography}%

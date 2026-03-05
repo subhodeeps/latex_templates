@@ -1,0 +1,188 @@
+% ==========================================
+% DOCUMENT METADATA
+% ==========================================
+% Author(s): Subhodeep Sarkar
+% Affiliation: IIT Madras
+% Contact: subhodeep.sarkar1@gmail.com
+% Date: March 2026
+% 
+
+% =========================================================================
+% TEMPLATE: Response to Reviewers
+% FILE: response_to_reviewers_template.tex
+% =========================================================================
+
+% TODO LIST:
+% [ ] 1. Update Manuscript ID in \title.
+% [ ] 2. Sync "General Comments" with the actual Reviewer Report.
+% [ ] 3. Ensure all \RC numbers are sequential (Check for duplicate RC3s!).
+% [ ] 4. Verify that \textnormal{\textsc{...}} is used for small-caps in math.
+% [ ] 5. Run 'chktex' or check the 'Problems' tab for Overfull \hbox warnings
+
+
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[left=20mm,right=20mm,top=30mm,bottom=30mm]{geometry}
+
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage[compress]{cite}
+\usepackage{amssymb}
+\usepackage{bm}
+\usepackage{dcolumn}
+\usepackage{color}
+\usepackage{mathrsfs}
+\usepackage{amsfonts}
+\usepackage{varioref}
+\usepackage{textcomp}
+\usepackage[parfill]{parskip}
+\usepackage{microtype} 
+
+\RequirePackage[colorlinks,citecolor=blue,urlcolor=magenta,linkcolor=blue]{hyperref}
+\allowdisplaybreaks
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%% Macros %%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\newcommand{\CM}[1]{
+\vskip 0.1 truecm
+\textbf{Changes made:}
+\vskip 0.1 cm
+\noindent
+\rule{\textwidth}{2pt}
+#1
+\vskip 0.1 cm
+\noindent
+\rule{\textwidth}{2pt}
+\vskip 0.5 cm}
+
+\newcommand{\RC}[2]{
+$\blacksquare $ \textbf{(#1) \textcolor{red}{Referee's Comment:}~}\textit{#2}
+\vskip 0.1 cm
+\noindent}
+
+\newcommand{\ourRspn}[1]{\textbf{Our Response:~}#1
+\vskip 0.5 cm
+\noindent}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\labelformat{section}{Section #1}
+\labelformat{subsection}{Section #1}
+\labelformat{equation}{Eq.~(#1)}
+\labelformat{figure}{Fig.~#1}
+\labelformat{table}{Table.~#1}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\title{
+\vspace{-2.5cm}
+\LARGE{
+\underline{Manuscript DP8008135/PHAKE}\\
+\underline{Response to the comments of Reviewer 2}
+}
+}
+\author{}
+\date{}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+\maketitle
+\vspace{-1.8cm}
+
+\noindent
+We thank the esteemed Referee for reviewing our manuscript and for providing a detailed, albeit shockingly traditional, report. We also extend our gratitude to the Editor for handling the submission without immediately rejecting it. We note that the referee has remarked,
+
+\noindent
+``\emph{This manuscript presents an unorthodox analysis of a highly questionable theoretical framework involving coffee. The results appear potentially hazardous to the field of high-energy physics, and the author's reliance on `vibes' is deeply concerning but can be highly entertaining for the communtiy . . .}''
+
+\noindent
+but has also raised several questions regarding certain technical aspects of the analysis, particularly concerning our computational methods and missing figures. Taking these comments into careful consideration, we have revised the manuscript exactly as much as our current caffeine levels permit. We hope that the referee will find the revised version slightly more palatable, or at least give up and approve it. All the changes introduced in the revised manuscript are marked in \textcolor{red}{red}. Our responses to the referee’s comments are provided below. 
+
+% Here is the unhinged version which you can reuse
+% We thank the esteemed Referee for reviewing our manuscript and for providing a detailed and comprehensive report, and we also extend our gratitude to the Editor for handling the submission. We note that the referee has remarked,
+
+%\noindent
+
+%``\emph{This manuscript presents an interesting analysis of the underlying theoretical framework and addresses a problem that is currently under active investigation in high-energy theory. The results appear potentially relevant to ongoing developments in the field.}''
+
+%\noindent
+
+%but has also raised several questions and suggestions regarding certain technical aspects of the analysis and the presentation of the results. Taking these comments into careful consideration, we have revised the manuscript accordingly and clarified a number of points in the text. We hope that the referee will find the revised version suitable for publication. All the changes introduced in the revised manuscript are marked in \textcolor{red}{red}. Our responses to the referee’s comments are provided below. We also note that all equation, figure, and reference numbers mentioned in our responses correspond to those appearing in the revised manuscript.
+
+
+\vskip 0.1 true cm
+\noindent
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{General Comments}
+
+\RC{1}{The derivation of the Vanilla Hazelnut Dread (VHD) phase in Section 2.3 appears somewhat psychotic. In particular, it is not clear how the constraint imposed by the ``sentient and vindictive coffee machine" is mathematically consistently implemented when integrating out the $\textnormal{\textsc{anxiety}}^{3/2}$ field.}
+
+\ourRspn{We thank the Referee for pointing out that their understanding of barista-space is somewhat limited. The constraint arises naturally when the espresso shortage acts as a Lagrange multiplier. After substituting the tears of our blameless intern back into the action, the resulting quadratic form can be diagonalized in a non-commutative Macchiato space. The resulting determinant contributes only an overall feeling of despair and therefore does not modify the fundamental thermodynamics of the VHD phase. We have now expanded the discussion in the revised manuscript to make these steps painstakingly explicit for the classically-minded reader.}
+
+\CM{
+\textbf{Page 3:} We have inserted a paragraph below the VHD equation clarifying how the coffee machine's vindictive nature serves as an ultraviolet cutoff before integrating out the auxiliary anxiety field.
+
+\textbf{Page 4:} Added a footnote explicitly blaming the intern for any residual non-renormalizability.
+}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\RC{2}{The interpretation of the results in Section 4 is entirely unclear, primarily because Figure 1 (\texttt{fig:detrate}) is literally absent from the manuscript. The authors claim it shows a ``spike in numerical detections," but the text simply says ``(omitted for clarity)." A paper cannot omit its primary result figure for clarity.}
+
+\ourRspn{This is an important point, though frankly, quite pedantic. The figure was omitted because the attempt to render it caused Mathematica to violently consume $32$ GB of RAM and subsequently crash the department server following an anomalous, rapid-fire sequence of \texttt{Shift+Enter} keystrokes. To verify this, we repeated the compilation using higher truncation orders of our patience, and observed that the figure still wouldn't compile. This behavior indicates that the missing feature is an intrinsic, physical property of the Caffeinated Neutrino's wavefunction, which violently resists observation. In the revised manuscript, we have maintained the omission but added a brief discussion regarding the philosophical implications of unobservable plots.}
+
+\CM{
+\textbf{Page 7:} Left the figure missing. 
+
+\textbf{Page 8:} Additional discussion included explaining why demanding a visible plot violates the Caffeinated Uncertainty Principle. 
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\RC{3}{The authors state in Section 4 that Figure 1, which supposedly contains the primary numerical results, is ``omitted for clarity." Yet, in Section 3, they have included a large, entirely unreferenced photograph of a cat (which currently occupies the true Figure 1 position). It is unacceptable for a scientific manuscript to omit critical data plots while dedicating half a column to an unreferenced pet photograph.}
+
+\ourRspn{We strongly disagree with the Referee's characterization of the Theory \texttt{cat} as a \emph{mere} ``pet photograph." As explicitly stated in the caption, the cat is actively simulating the path integral over dinner options, a computationally heavy task that justifies its spatial footprint in the manuscript. Furthermore, the inclusion of the cat was mathematically necessary to stabilize the document's local layout geometry. Regarding the missing detection rate figure, lab security footage confirms that the catastrophic $32$ GB memory leak and rogue \texttt{Shift+Enter} keystrokes discussed in our response to Comment 2 were initiated precisely when the cat walked across the keyboard. Therefore, the cat did, in a very real computational sense, eat the data. To address the Referee's concern about the lack of formal referencing, we have now explicitly cited the cat in the main text.}
+
+\CM{
+\textbf{Page 5:} Added a formal \texttt{\textbackslash label} to the cat figure and inserted a cross-reference in the main text of Section 3, clarifying that the cat's keyboard interference was the direct cause of the uncooperative branch cuts and the missing Figure.
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Minor Comments}
+
+\RC{4}{Some notation in Section 4 could be clarified. For example, Trial 4 in Table I reports a negative detection rate of -17. Furthermore, Trial 3 is listed simply as ``NaN". This is not a physical result.}
+
+\ourRspn{We agree with the Referee that the notation could cause confusion for those who strictly adhere to real-number topologies. As explicitly stated in the text, the negative detection rate is clear, undeniable evidence of retrocausal foam entanglement. Regarding Trial 3, ``NaN" is indeed a physical result under the Highly Optimistic Approximation (HOA); it represents a state of total numerical apathy. We have adjusted the font styling to make these results look more authoritative.}
+
+\CM{
+The ``NaN" in Table I has been changed from standard text to \texttt{NaN} to assert computational dominance. The negative sign in Trial 4 has been bolded.
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\vskip 0.5 cm
+
+We thank the Referee again for the helpful comments that marginally improved the presentation of the manuscript. We hope that the revised version addresses all the concerns raised, and we respectfully request that the associated multi-hundred-page funding proposal be approved immediately.
+
+% The sane versions which one can recycle
+
+%We thank the Referee again for the helpful comments that improved the presentation of the manuscript. We hope that the revised version addresses all the concerns raised.
+
+%We again thank the Referee for the valuable inputs that led us to improve the draft substantially. We humbly hope that the Editor and the Referee find our response and the revised version of the draft adequate.
+
+
+
+\vskip 0.5 cm
+
+Yours faithfully,
+
+Ima Phake \\
+Department of Theoretical Absurdity\\
+University of Inexplicable Studies
+
+\end{document}
