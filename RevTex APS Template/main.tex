@@ -1,6 +1,48 @@
+% ==========================================
+% DOCUMENT METADATA
+% ==========================================
+% Author(s): Subhodeep Sarkar
+% Affiliation: IIT Madras
+% Contact: subhodeep.sarkar1@gmail.com
+% Date: March 2026
+% 
+
+% ==========================================
+
+% ==========================================
+% DOCUMENT CLASS SELECTION & OPTIONS
+% ==========================================
+% 
+% REVTeX Version:
+%   - revtex4-2: The modern standard (released ~2019). Better compatibility with 
+%                modern packages and bug fixes.
+%   - revtex4-1: The older 2010 version. Kept commented out as a fallback just in case 
+%                a specific journal submission system or an older TeX engine complains.
+% 
+% Note: In revtex4-1, the abstract appears with the title on the first page in Preprint Mode.
+%
+% Society & Journal Options:
+%   - aps: Specifies American Physical Society styling (alternatives: aip, aapm).
+%   - prd: Journal style for Physical Review D (alternatives: prl for Letters, pra, prb, etc.).
+%
+% Styling Options:
+%   - 12pt: Base font size (alternatives: 10pt, 11pt). Note: 'reprint' usually forces 10pt anyway.
+%   - superscriptaddress: Associates authors with affiliations using little superscript numbers.
+%                         (alternative: 'groupedaddress', which groups authors by institution).
+%   - nofootinbib: Forces footnotes to the bottom of the page. Without this, REVTeX 
+%                  aggressively shoves all your footnotes into the bibliography.
+%   - longbibliography: Forces paper titles to display in the bibliography. (Without this, 
+%                       PRD style sometimes hides titles to save space).
+%
+% Layout Toggle (Choose One):
+%   - preprint: Single-column format, spacious, best for drafting and review.
+%   - reprint:  Two-column format, closely matches the final published PRD layout.
+% 
+% *** NOTE *** % Changing to 'reprint' will automatically activate the \smartbreak macro 
+% lower in this preamble to split wide equations across the narrower columns!
+
 %\documentclass[nofootinbib,prd,12pt,reprint,longbibliography,aps,superscriptaddress]{revtex4-1}
 \documentclass[nofootinbib,prd,12pt,preprint,longbibliography,aps,superscriptaddress]{revtex4-2}
-
 % ==========================================
 % PACKAGES
 % ==========================================
@@ -17,6 +59,7 @@
 \usepackage{braket}
 \usepackage{lipsum} 
 \usepackage{microtype}
+
 % --- Drafting & Color ---
 %\usepackage{showkeys}
 %\usepackage{xcolor}
