@@ -1,11 +1,17 @@
-# LaTeX Templates
+# REVTeX Templates
 
-Small collection of `LaTeX` templates that I use frequently.
+Templates related to the REVTeX document class, commonly used for APS/AIP journals.
 
-The goal of this repository is to keep minimal, reusable starting points for common academic documents so they can be reused across projects.
+Contents:
 
-Current contents:
+- `main.tex`  
+  Minimal starting template for writing a paper using `revtex4-2`.
 
-- `revtex/` – templates for papers written with REVTeX and for preparing referee reports.
+- `referee_response_template.tex`  
+  Simple template for writing structured responses to referee reports during peer review.
 
-More templates may be added over time.
+- `JHEP.bst`  
+  BibTeX style file for formatting references according to the Journal of High Energy Physics style.
+
+- `spphys.bst`  
+  BibTeX style file based on APS reference formatting, adapted for Springer physics journals.

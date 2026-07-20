@@ -1,0 +1,68 @@
+# Auxiliary files
+*.aux
+# *.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.idx
+*.ilg
+*.ind
+*.lof
+*.log
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.xdv
+
+# Bibliography
+*.acn
+*.acr
+*.alg
+*.glg
+*.glo
+*.gls
+*.ist
+
+# MakeIndex / nomenclature
+*.nlo
+*.nls
+*.nlg
+
+# TikZ externalization
+*.dpth
+*.md5
+
+# latexmk
+latexmkrc.user
+
+# Build directories
+build/
+out/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# PDFs (uncomment if generated and not tracked)
+# *.pdf
+
+# VS Code
+.vscode/
+
+# TeX editors
+*.synctex(busy)
+*.nav
+*.snm
+*.vrb
+
+# arXiv packaging
+*.zip
+
+# macOS
+.DS_Store
+._*

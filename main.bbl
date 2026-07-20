@@ -1,0 +1,59 @@
+\begin{thebibliography}{10}
+\providecommand{\url}[1]{{#1}}
+\providecommand{\urlprefix}{URL }
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{DOI \discretionary{}{}{}#1}\else
+  \providecommand{\doi}{DOI \discretionary{}{}{}\begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem{Einstein1923Banana}
+Albert Einstein, On the statistical mechanics of overripe bananas, Journal of Fruit Physics \textbf{1}, 1 (1923)
+
+\bibitem{Smith2022Void}
+John~Q. Smith, Measuring nothing: Experimental approaches to the void, Journal of Null Results \textbf{42}, 0 (2022)
+
+\bibitem{BaristaSymmetry2021}
+Mocha~R. Gauge, Symmetry breaking via froth-induced phase shifts, Coffee Letters B \textbf{99}, 3 (2021)
+
+\bibitem{QuantumRegret}
+E.~Minent, Quantum regret minimization in failed thought experiments, Journal of What-If Studies \textbf{14}, 101 (2022)
+
+\bibitem{UncertaintyLove}
+H.~Dates, The uncertainty principle of romantic commitment, Physics of Human Entanglement \textbf{12}, 314 (2019)
+
+\bibitem{CaffeinatedMistake2019}
+Latte~S. Error, The accidental discovery of caffeinated neutrinos, Annals of Misinterpretation \textbf{13}, 404 (2019)
+
+\bibitem{MoodyMatrices2023}
+Matrix Emotions, Emotional states of unstable linear systems, Journal of Sentient Algebra \textbf{66}, 666 (2023)
+
+\bibitem{InterdimensionalToast}
+Butter~E. Side, Topology of interdimensional toast landing, Quantum Breakfast Studies \textbf{7}, 8 (2021)
+
+\bibitem{FluctuatingTequila}
+Jose Cuervo, On the quantum properties of the tequila quark, Physical Review Drunk \textbf{7}, 11 (2017)
+
+\bibitem{CoffeeMachineConsciousness}
+Bean~R. Signal, Evidence of consciousness in laboratory coffee equipment, AI and Appliance Letters \textbf{3}, 17 (2023)
+
+\bibitem{SchrodingerEspresso}
+Cat~P. Schr{\"o}dinger, Dual-state espresso machines and quantum crema, Annals of Quantum Caffeine \textbf{1}, 1 (1935)
+
+\bibitem{DarkMatterGuilt}
+H.~Shame, Massive guilt as a candidate for dark matter, Cosmic Psychology Quarterly \textbf{42}, 1984 (2020)
+
+\bibitem{FundingProposalEntropy}
+Grantee~Z. Hopeful, Entropy maximization in grant proposals, Journal of Creative Budgeting \textbf{101}, 99 (2024)
+
+\bibitem{SisyphusFunding}
+S.~Phuss, Perpetual grant writing in nonlinear bureaucratic space, Theoretical Despair Letters \textbf{3}, 404 (2018)
+
+\bibitem{DairyDiscrepancy2020}
+Soy~L. Scream, Inconsistencies in oat vs. almond vacuum interactions, Dairy-Free Physics Review \textbf{9}, 2 (2020)
+
+\bibitem{CatReviewer2020}
+Cattabaram Catanan, Meow: A critical review, Journal of Feline Anthropology \textbf{0}, 1 (2020)
+
+\bibitem{BlameTheIntern2024}
+Unknown Intern, I swear {I} didn't do it, Proceedings of the Blame Conference \textbf{404}, 123 (2024)
+
+\end{thebibliography}
