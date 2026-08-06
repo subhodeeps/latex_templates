@@ -2,9 +2,9 @@
 % DOCUMENT METADATA
 % ==========================================
 % Author(s): Subhodeep Sarkar
-% Affiliation: IIT Madras
+% Affiliation: IIT Gandhinagar
 % Contact: subhodeep.sarkar1@gmail.com
-% Date: March 2026
+% Date: August 2026
 % 
 
 % =========================================================================
@@ -17,7 +17,7 @@
 % ==========================================
 % 
 % REVTeX Version:
-%   - revtex4-2: The modern standard (released ~2019). Better compatibility with 
+%   - revtex4-2: The latest version (released ~2019). Better compatibility with 
 %                modern packages and bug fixes.
 %   - revtex4-1: The older 2010 version. Kept commented out as a fallback just in case 
 %                a specific journal submission system or an older TeX engine complains.
@@ -29,7 +29,7 @@
 %   - prd: Journal style for Physical Review D (alternatives: prl for Letters, pra, prb, etc.).
 %
 % Styling Options:
-%   - 12pt: Base font size (alternatives: 10pt, 11pt). Note: 'reprint' usually forces 10pt anyway.
+%   - 10pt: Base font size (alternatives: 12pt). Note: 'reprint' usually forces 10pt anyway.
 %   - superscriptaddress: Associates authors with affiliations using little superscript numbers.
 %                         (alternative: 'groupedaddress', which groups authors by institution).
 %   - nofootinbib: Forces footnotes to the bottom of the page. Without this, REVTeX 
@@ -45,54 +45,106 @@
 % lower in this preamble to split wide equations across the narrower columns!
 
 %\documentclass[nofootinbib,prd,12pt,reprint,longbibliography,aps,superscriptaddress]{revtex4-1}
-\documentclass[nofootinbib,prd,12pt,reprint,longbibliography,aps,superscriptaddress]{revtex4-2}
+\documentclass[10pt,aps,prd,reprint,superscriptaddress,nofootinbib,nobibnotes,longbibliography,floatfix]{revtex4-2}
 % ==========================================
 % PACKAGES
 % ==========================================
-\usepackage{graphicx} 
-\usepackage{amsmath}
-\usepackage{amssymb}
-\usepackage{amsfonts}
-\usepackage{amsthm}
-\usepackage{mathrsfs} 
-\usepackage{color}
-\usepackage{array}
-\usepackage{verbatim}
-\usepackage{url}
-\usepackage{braket}
-\usepackage{lipsum} 
+% ==========================================
+% PACKAGES
+% ==========================================
+
+%------------------------------------------------
+% Encoding and fonts
+%------------------------------------------------
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{anyfontsize}
 \usepackage{microtype}
 
-% --- Drafting & Color ---
-%\usepackage{showkeys}
-%\usepackage{xcolor}
+%------------------------------------------------
+% Mathematics
+%------------------------------------------------
+\usepackage{amsmath,amssymb,amsfonts,amsthm}
+\usepackage{mathtools}
+\usepackage{mathrsfs}
+\usepackage{bm}
+\usepackage{commath}
+\usepackage{tensor}
+\usepackage{leftindex}
+\usepackage{braket}
+\usepackage{accents}
+\usepackage{cancel}
+\usepackage{siunitx}
+\usepackage{slashed}
 
-% hyperref must be loaded after most standard packages to prevent conflicts
+%------------------------------------------------
+% Graphics and colors
+%------------------------------------------------
+\usepackage{graphicx}
+\usepackage[dvipsnames]{xcolor}
+
+%------------------------------------------------
+% Tables
+%------------------------------------------------
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{hhline}
+\usepackage{tabularray}
+
+%------------------------------------------------
+% Lists and formatting
+%------------------------------------------------
+\usepackage{enumitem}
+\usepackage{csquotes}
+\usepackage{chngcntr}
+\usepackage{pifont}
+\usepackage[normalem]{ulem}
+
+%------------------------------------------------
+% Utilities
+%------------------------------------------------
+\usepackage{comment}
+\usepackage{verbatim}
+\usepackage{lipsum} 
+
+% >>>  MARGIN NOTES https://tex.stackexchange.com/a/178806  >>>
+\setlength{\marginparwidth}{1.5cm}
+\usepackage{xargs} % allows optional arguments (like [inline]) in custom commands
+% To completely suppress all notes for the final submission, add the 'disable' option like this:
+% \usepackage[disable, colorinlistoftodos, prependcaption, textsize=tiny]{todonotes}
+\usepackage[colorinlistoftodos, prependcaption, textsize=tiny]{todonotes}
+
+%------------------------------------------------
+% Hyperlinks (load near the end)
+%------------------------------------------------
 \usepackage[
-colorlinks=true,
-linkcolor=blue,
-urlcolor=magenta,
-filecolor=blue,
-citecolor=red,
-pdfstartview=FitV,
-pdftitle={},
-pdfauthor={},
-pdfsubject={},
-pdfkeywords={},
-pdfpagemode={},
-bookmarksopen=true
+	colorlinks=true,
+	linkcolor=blue,
+	citecolor=red,
+	urlcolor=magenta,
+	filecolor=blue,
+	pdfstartview=FitV,
+	bookmarksopen=true
 ]{hyperref}
 
-% orcidlink must be loaded after hyperref
+%------------------------------------------------
+% ORCID (must follow hyperref)
+%------------------------------------------------
 \usepackage{orcidlink}
-
 % ==========================================
 % DOCUMENT FORMATTING
 % ==========================================
-\linespread{1.1}
+
+%\linespread{1.1}
+
+\pdfstringdefDisableCommands{\def\\{~}}
+
+\DeclareMathAlphabet{\mathpzc}{OT1}{pzc}{m}{it}
+
+\pdfsuppresswarningpagegroup=1
 
 \numberwithin{equation}{section}
-\renewcommand\theequation{\arabic{section}.\arabic{equation}}
+\renewcommand{\theequation}{\arabic{section}.\arabic{equation}}
 
 \makeatletter
 \if@twocolumn
@@ -105,115 +157,146 @@ bookmarksopen=true
 % ==========================================
 % BRACKETS & ENCLOSURES
 % ==========================================
-\newcommand{\Exp}[1]{\exp{\biggl(#1 \biggr)}}
-\newcommand{\BP}[1]{\biggl(#1 \biggr)}
-\newcommand{\EX}[1]{\exp{\biggl(#1 \biggr)}}
-\newcommand{\EEX}[1]{\exp{\Biggl[#1 \Biggr]}}
-\newcommand{\EEEX}[1]{\exp{\left[\vbox to 21pt{} #1 \right]}}
-\newcommand{\pa}[1]{\left(#1 \right)}
-\newcommand{\PA}[1]{\biggl(#1 \biggr)}
-\newcommand{\PPA}[1]{\left(\vbox to 21pt{} #1 \right)}
-\newcommand{\BR}[1]{\Biggl[#1 \Biggr]}
-\newcommand{\BBR}[1]{\left[\vbox to 21pt{} #1 \right]}
-\newcommand{\abs}[1]{\left|#1\right|}
+
+\newcommand{\Exp}[1]{\exp\!\bigl(#1\bigr)}
+\let\EX\Exp
+
+\newcommand{\EEX}[1]{\exp\!\Bigl[#1\Bigr]}
+\newcommand{\EEEX}[1]{\exp\!\left[\vphantom{\int}#1\right]}
+
+\newcommand{\pa}[1]{\left(#1\right)}
+\newcommand{\PA}[1]{\bigl(#1\bigr)}
+\newcommand{\PPA}[1]{\left(\vphantom{\int}#1\right)}
+
+\newcommand{\BR}[1]{\Bigl[#1\Bigr]}
+\newcommand{\BBR}[1]{\left[\vphantom{\int}#1\right]}
+
 \newcommand{\ave}[1]{\langle #1\rangle}
-\def\la{\langle}
-\def\lb{\rangle}
+
+\newcommand{\la}{\langle}
+\newcommand{\lb}{\rangle}
 
 % ==========================================
-% FONTS & ALIASES
+% MATH ALPHABETS & FONTS
 % ==========================================
-\newcommand{\bb}[1]{\mathbf{#1}}
-\newcommand{\ca}[1]{\mathcal{#1}}
-\newcommand{\scr}[1]{\mathscr{#1}}
+\newcommand{\mb}[1]{\mathbf{#1}}    
+\newcommand{\mc}[1]{\mathcal{#1}}   
+\newcommand{\ms}[1]{\mathscr{#1}}  
+
 \newcommand{\ti}[1]{\tilde{#1}}
-\def\ov{\overline}
-\def\cl{\centerline}
+\newcommand{\ov}{\overline}
+\newcommand{\cl}{\centerline}
+
+% Calligraphic shortcuts
+\newcommand{\CA}{\mathcal{A}}
+\newcommand{\CC}{\mathcal{C}}
+\newcommand{\CI}{\mathcal{I}}
+\newcommand{\CO}{\mathcal{O}}
+\newcommand{\CN}{\mathcal{N}}
+\newcommand{\CW}{\mathcal{W}}       
 
 % ==========================================
-% MATH OPERATORS & GREEK LETTERS
+% MATH OPERATORS
 % ==========================================
-\def\tr{{\mathrm{tr}}}
-\def\ii{{\mathrm{i}}}
-\def\csec{{\mathrm{csec}}}
-\def\csch{{\mathrm{csch}}}
-\def\coth{{\mathrm{coth}}}
-\def\sinh{{\mathrm{sinh}}}
-\def\cosh{{\mathrm{cosh}}}
-\def\tanh{{\mathrm{tanh}}}
-\def\Re{{\rm Re}}
-\def\s{\sqrt}
-\def\f {\frac}
-\def\df {\dfrac}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\csec}{csec}
+\DeclareMathOperator{\csch}{csch}
+\DeclareMathOperator{\ord}{ord}     
 
-\def\a{{\alpha}}
-\def\ap{\alpha}
-\def\al{\alpha'}
-\def\apm{{\alpha'}}
-\def\b{{\beta}}
-\def\g{{\gamma}}
-\def\G{{\Gamma}}
-\def\D{{\Delta}}
-\def\ep{{\epsilon}}
-\def\th{{\theta}}
-\def\k{{\kappa}}
-\def\l{{\lambda}}
-\def\L{{\Lambda}}
-\def\m{{\mu}}
-\def\n{{\nu}}
-\def\rh{\rho}
-\def\vp{\varphi}
-\def\ch{{\chi}}
-\def\w{{\omega}}
+\renewcommand{\Re}{\operatorname{Re}}
+\renewcommand{\Im}{\operatorname{Im}} 
 
-% ==========================================
-% PHYSICS SHORTHAND
-% ==========================================
+\newcommand{\ii}{\mathrm{i}}
+\renewcommand{\d}{\mathrm{d}}       
 \newcommand{\ex}[1]{\mathrm{e}^{#1}}
-\def\d{{\mathrm{d}}}
-\def\Mp{m_{{\rm P}}}
-\def\Ph{{\Phi }}
-\def\p{\partial}
-\def\de{\partial}
-\def\db{\bar{\partial}}
-\def\pslash{\p \llap{/}}
-\def\Dslash{D \llap{/}}
-\def\we{\wedge}
-\def\lr{\leftrightarrow}
-\def\pr{\propto}
-\def\ddbp{\mbox{D}p-\overline{\mbox{D}p}}
-\def\ddbt{\mbox{D}2-\overline{\mbox{D}2}}
-\def\MG{{\bf MG:}}
-\def\CA{{\cal A}}
-\def\CC{{\cal C}}
-\def\CI{{\cal I}}
-\def\CO{{\cal O}}
-\def\CN{{\cal N}}
-\def\o{{\rm ord}}
-\def\r{\rightarrow}
 
 % ==========================================
-% STRUCTURAL COMMANDS
+% GREEK LETTERS 
+% (Note: \renewcommand used to prevent "already defined" errors)
 % ==========================================
-\def\be{\begin{equation}}
-\def\ee{\end{equation}}
-\def\ba{\begin{eqnarray}}
-\def\ea{\end{eqnarray}}
-\def\no{\nonumber\\}
-\def\nn{\nonumber\\}
-\def\ddd{\cdot\cdot\cdot}
+\renewcommand{\a}{\alpha}           
+\newcommand{\al}{\alpha'}          
+\renewcommand{\b}{\beta}      
+\newcommand{\g}{\gamma}
+\newcommand{\G}{\Gamma}
+\newcommand{\D}{\Delta}
+\newcommand{\ep}{\epsilon}
+\renewcommand{\th}{\theta}    
+\renewcommand{\k}{\kappa}     
+\renewcommand{\l}{\lambda}    
+\renewcommand{\L}{\Lambda}    
+\newcommand{\m}{\mu}
+\newcommand{\n}{\nu}
+\newcommand{\rh}{\rho}
+\newcommand{\vp}{\varphi}
+\newcommand{\ch}{\chi}
+\newcommand{\w}{\omega}
+
+% ==========================================
+% SHORTCUTS & SYMBOLS
+% ==========================================
+\newcommand{\sq}{\sqrt}      
+\newcommand{\f}{\frac}
+\newcommand{\df}{\dfrac}
+
+\newcommand{\p}{\partial}           
+\newcommand{\db}{\bar{\partial}}
+
+% Slash notation 
+\newcommand{\pslash}{\slashed{\partial}}
+\newcommand{\Dslash}{\slashed{D}}
+
+\newcommand{\we}{\wedge}
+\newcommand{\lr}{\leftrightarrow}
+\newcommand{\pr}{\propto}
+\renewcommand{\r}{\rightarrow}
+
+\newcommand{\Mp}{m_{\mathrm{P}}}
+\newcommand{\Ph}{\Phi}
+
+\newcommand{\ddbp}{\mathrm{D}p-\overline{\mathrm{D}p}} 
+\newcommand{\ddbt}{\mathrm{D}2-\overline{\mathrm{D}2}}
+
+\newcommand{\MG}{\textbf{MG:}}
+
+% ==========================================
+% STRUCTURE
+% ==========================================
+\newcommand{\be}{\begin{equation}}
+\newcommand{\ee}{\end{equation}}
+
+\newcommand{\ba}{\begin{eqnarray}}
+\newcommand{\ea}{\end{eqnarray}}
+
+\newcommand{\nn}{\nonumber\\}      
+\newcommand{\ddd}{\cdots}          
 
 % ==========================================
 % CUSTOM MACROS - DEMO
 % ==========================================
+
+% >>> MARGIN COMMENT MACRO >>>
+\definecolor{ss}{rgb}{0.54, 0.17, 0.89} 
+
+% Usage: \svs{comment} (for margin note) OR \svs[inline]{comment} (for in-text block)
+\newcommandx{\svs}[2][1=]{%
+    \todo[linecolor=ss, backgroundcolor=ss!15, bordercolor=ss, #1]{%
+        \textcolor{ss}{\textbf{SS:} {#2}}%
+    }%
+}
+% \newcommandx{\svs}[2][1=]{%
+%     \todo[linecolor=ss, backgroundcolor=ss!15, bordercolor=ss, #1]{%
+%         \textcolor{ss}{\textbf{SS:} \textit{#2}}%
+%     }%
+% }
+
+
 \newcommand{\CNu}{Caffeinated Neutrino} 
 \newcommand{\HOA}{HOA} 
 
-% Kept \text{} for these two since they are short and used inside your equations
 \newcommand{\deadline}{\text{deadline}}
 \newcommand{\Latte}{\text{Latte}}
 
-% Stripped \text{} from these so they can properly word-wrap in two-column mode!
 \newcommand{\cat}{\texttt{cat}}
 \newcommand{\funding}{Give us more money}
 \newcommand{\oops}{\textbf{Oops!}}
@@ -246,7 +329,7 @@ bookmarksopen=true
 	
 	Our model uses an expressive field: the milk-to-espresso ratio \Latte$(t)$.
 	\be
-	\psi_{\CNu} = \s{\hbar} e^{\ii\pi/3} \cdot \Latte(t)
+	\psi_{\CNu} = \sq{\hbar} e^{\ii\pi/3} \cdot \Latte(t)
 	\ee
 	
 	This framework is made more solid by our use of italics and unjustified confidence. Inspired by the Latte Lagrangian~\cite{CaffeinatedMistake2019}, we postulate that baristas can enact symmetry breaking via foam art, particularly in topologically nontrivial mugs.
@@ -257,13 +340,13 @@ bookmarksopen=true
 	\[
 	\mathbf{C}_{\text{brew}} =
 	\begin{bmatrix}
-		1 & \ii & \s{2} \\
+		1 & \ii & \sq{2} \\
 		\pi & 0 & e \\
 		42 & -1 & \infty
 	\end{bmatrix}
 	\]
 	
-	The trace is undefined due to emotional instability of the third row~\cite{MoodyMatrices2023}. We suspect entanglement with a neighboring donut field may play a role~\cite{InterdimensionalToast}. The determinant is imaginary, but insists it's valid.
+	The trace is undefined due to emotional instability of the third row~\cite{MoodyMatrices2023} . We suspect entanglement with a neighboring donut field may play a role~\cite{InterdimensionalToast}. The determinant is imaginary\svs{The matrix determinat evaluates to $\infty$. Should we add a footnote blaming the intern?}, but insists it's valid.
 	
 	Eigenstates of this matrix correspond to caffeine-induced hallucinations, labeled by flavor quantum numbers $\ket{\textsc{vanilla}}$, $\ket{\textsc{hazelnut}}$, and $\ket{\textsc{existentialdread}}$. Normalization fails unless you believe hard enough.
 	
@@ -302,15 +385,15 @@ bookmarksopen=true
 	
 	
 	\section{Computational Methods}
+
+	In keeping with our theoretical disposition and natural aversion to experimental apparatus, all investigations were conducted numerically in a strictly hypothetical vacuum. However, the room temperature was maintained at precisely 294.15 Kelvin to make ourselves forget about climate change. Each computational run was initiated by playing Lo-fi beats to relax and caffeinate neutrinos~\cite{SchrodingerEspresso, CoffeeMachineConsciousness}. The primary tool was \textsc{Mathematica} v4.2.0\svs{Don't mention we actually used Julia! The  committee might mistaken her for the intern. Just let them think we suffered through Mathematica.}, chosen for its symbolic dexterity, out-of-the box support for arbitrary precision arithmetic and its uncanny ability to crash only when unsaved notebooks are involved. 
 	
 	\begin{figure}[ht]
 		\centering
-		\includegraphics[width=0.45\textwidth]{plots/cat.jpg}
+		\includegraphics[width=0.35\textwidth]{plots/cat.jpg}
 		\caption{Theory \cat, shown here simulating the path integral over dinner options.}
 	\end{figure}
-	
-	In keeping with our theoretical disposition and natural aversion to experimental apparatus, all investigations were conducted numerically in a strictly hypothetical vacuum. However, the room temperature was maintained at precisely 294.15 Kelvin to make ourselves forget about climate change. Each computational run was initiated by playing Lo-fi beats to relax and caffeinate neutrinos~\cite{SchrodingerEspresso, CoffeeMachineConsciousness}. The primary tool was \textsc{Mathematica} v4.2.0, chosen for its symbolic dexterity, out-of-the box support for arbitrary precision arithmetic and its uncanny ability to crash only when unsaved notebooks are involved. 
-	
+
 	We modeled the evolution of the \CNu ~field $\psi_{\CN}$ using a complex-valued, non-linear foam-dynamics equation derived from the extended Latte Lagrangian~\cite{CaffeinatedMistake2019}. The simulations involved solving the non-linear foam wave equation in a curved barista-space background, while manually selecting plot colors to match the mood of each weekday. Initial conditions were sampled from a Boltzmann distribution over barista error margins. Perturbative expansions were carried out up to $\mathcal{O}(\text{boredom}^3)$, and saddle-point approximations were used whenever integrals began to resemble regret. Precision was regulated by the amount of sugar in the coder's bloodstream. When plotting the imaginary part of $\psi_{\CN}$ as a function of espresso intensity, \texttt{NDSolve} refused to converge unless coaxed with poetry and screenshots of latte art.
 	
 	We emphasize that no amount of numerical stability analysis could overcome the chaos introduced by random keyboard cat interference, inexplicable kernel crashes and very much explainable segmentation faults during peak caffeine hours. Indeed, one particularly dense run crashed after printing only ``Evaluating cell…" for three hours, during which the intern aged visibly. These experiences confirm the longstanding conjecture that numerical computation is not immune to existential despair.
@@ -353,7 +436,7 @@ bookmarksopen=true
 	
 	
 \begin{acknowledgments}
-	We thank our coffee machine~\cite{CoffeeMachineConsciousness}, the \texttt{Quit Kernel} button in Mathematica, and the \cat ~who provided most of the theoretical insight~\cite{CatReviewer2020}. Additional thanks to the \intern ~who willingly took the blame~\cite{BlameTheIntern2024}.
+	We thank our coffee machine~\cite{CoffeeMachineConsciousness}, the \texttt{Quit Kernel} button in Mathematica, and the \cat ~who provided most of the theoretical insight~\cite{CatReviewer2020}. Additional thanks to the \intern ~who willingly took the blame~\cite{BlameTheIntern2024} \svs[inline]{I think I overdid the intern thing}.
 \end{acknowledgments}
 
 	\bibliography{bibliography}
