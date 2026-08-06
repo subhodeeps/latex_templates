@@ -279,9 +279,14 @@
 \definecolor{ss}{rgb}{0.54, 0.17, 0.89} 
 
 % Usage: \svs{comment} (for margin note) OR \svs[inline]{comment} (for in-text block)
+% \newcommandx{\svs}[2][1=]{%
+%     \todo[linecolor=ss, backgroundcolor=ss!15, bordercolor=ss, #1]{%
+%         \ttfamily\textcolor{ss}{\textbf{SS:} #2}%
+%     }%
+% }
 \newcommandx{\svs}[2][1=]{%
-    \todo[linecolor=ss, backgroundcolor=ss!15, bordercolor=ss, #1]{%
-        \textcolor{ss}{\textbf{SS:} {#2}}%
+    \todo[linecolor=ss, backgroundcolor=ss!5, bordercolor=ss, #1]{%
+        \sffamily\textcolor{ss}{\textbf{SS:} #2}%
     }%
 }
 % \newcommandx{\svs}[2][1=]{%
@@ -363,7 +368,8 @@
 			\langle \hat{y} \rangle &= \int y \cdot \text{vibe}(y) ~ dy
 		\end{align}
 	\end{subequations}
-	
+	\svs[inline]{Too many equations here. Add some filler text before Reviewer 2 realizes we don't know what we're doing.}
+
 	For completeness, we also define the Caffeinated Uncertainty Principle:
 	\be
 	\sigma_{\text{focus}} \cdot \sigma_{\text{buzz}} \geq \hbar \cdot \text{caffeine level}
@@ -437,7 +443,7 @@
 	
 	
 \begin{acknowledgments}
-	We thank our coffee machine~\cite{CoffeeMachineConsciousness}, the \texttt{Quit Kernel} button in Mathematica, and the \cat ~who provided most of the theoretical insight~\cite{CatReviewer2020}. Additional thanks to the \intern ~who willingly took the blame~\cite{BlameTheIntern2024} \svs[inline]{I think I overdid the intern thing}.
+	We thank our coffee machine~\cite{CoffeeMachineConsciousness}, the \texttt{Quit Kernel} button in Mathematica, and the \cat ~who provided most of the theoretical insight~\cite{CatReviewer2020}. Additional thanks to the \intern ~who willingly took the blame~\cite{BlameTheIntern2024} for all numerical instabilities, and to the funding agencies who have yet to respond to our proposal~\cite{FundingProposalEntropy, SisyphusFunding}. We also acknowledge the invaluable contributions of our imaginary collaborators, whose presence was felt but never seen.
 \end{acknowledgments}
 
 	\bibliography{bibliography}
